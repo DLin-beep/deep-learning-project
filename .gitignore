@@ -1,0 +1,22 @@
+# Datasets, environments and caches
+data/
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Features, checkpoints and predictions, written under pilot/out_* and the first pilots' out* folders
+/pilot/out*/
+/pilot/*/out*/
+/archive/paper-v1/*/out*/
+*.pt
+*.pth
+*.npy
+
+# Written by longleaf/sync_code.sh at each upload
+CODE_VERSION
+
+# Third-party code that is not ours to share (PanDerm in third_party/, REAP in external/)
+third_party/
+external/
