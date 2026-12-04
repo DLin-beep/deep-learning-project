@@ -129,7 +129,7 @@ def cache(t, out=OUT_S1):
     tab = target_table(t).reset_index(drop=True)
     tab.to_csv(d / f"{t}_index.csv", index=False)
     dst = d / f"{t}_u8.npy"
-    old = ROOT / "pilot" / "out_ft" / "eval_u8.npy"           # same preprocessing, same image order
+    old = ROOT / "outputs" / "pilot_finetune" / "eval_u8.npy"           # same preprocessing, same image order
     if t == "ham" and old.exists() and np.load(old, mmap_mode="r").shape[0] == len(tab):
         if not dst.exists():
             os.symlink(old, dst)

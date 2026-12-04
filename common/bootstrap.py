@@ -9,7 +9,7 @@ from common.data import load_isic
 from common.paths import ROOT
 
 N_BOOT = 2000
-LESIONS = ROOT / "pilot" / "out_s40" / "isic_lesions.csv"     # ISIC Archive lesion IDs of the ISIC 2018 images
+LESIONS = ROOT / "outputs" / "classifiers" / "isic_lesions.csv"     # ISIC Archive lesion IDs of the ISIC 2018 images
 
 
 class Boot:

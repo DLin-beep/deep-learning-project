@@ -9,6 +9,6 @@
   bootstrap   the hierarchical bootstrap, ISIC lesion units, and gains and levels from correctness arrays
   episodes    BSCD-FSL episodes
   linear_map  the linear-map test: a ridge map between two networks' features, scored as in the paper
-The paper's scripts (archive/paper-v1) use these through their old names (S1.make_splits, S4.BootS, ...), which pass
-in their own module's settings at call time. The scripts in pilot/ import them directly.
+The scripts from the screen to the reweighting test reach these through source_screen and credibility_checks
+(S1.make_splits, S4.BootS, ...), which pass in their own settings at call time. The later scripts import them directly.
 """

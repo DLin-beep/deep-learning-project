@@ -9,7 +9,7 @@ import torch
 from common.data import EVAL_TF, MEAN, STD, TRAIN_TF
 from common.paths import DATA
 
-# Stronger backbones (pilot/12_stronger_backbones) run at their own training resolution; all others at 224 px.
+# Stronger backbones (experiments/stronger_backbones) run at their own training resolution; all others at 224 px.
 # MICRO is their images per micro-batch in source training, where the default doesn't fit (other ViT-Ls use 8).
 RES = {"vitb_dinov2_518": 518, "vitl_dinov2_518": 518, "vitl_dinov3_512": 512}
 MICRO = {"vitb_dinov2_518": 8, "vitl_dinov2_518": 4, "vitl_dinov3_512": 4}

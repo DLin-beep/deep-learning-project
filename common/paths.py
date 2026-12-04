@@ -4,12 +4,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-OUT_S1 = ROOT / "pilot" / "out_s1"     # every network's checkpoints; HAM10000, DDR and ChestX-ray14 caches and features
-OUT_S4 = ROOT / "pilot" / "out_s4"     # the ISIC 2018 sets and every later target: caches and features
+OUT_S1 = ROOT / "outputs" / "source_screen"     # every network's checkpoints; HAM10000, DDR and ChestX-ray14 caches and features
+OUT_S4 = ROOT / "outputs" / "credibility_checks"     # the ISIC 2018 sets and every later target: caches and features
 
 
 def code_version():
-    """The commit the code comes from, read from CODE_VERSION (written by longleaf/sync_code.sh) or else from git."""
+    """The commit the code comes from, read from CODE_VERSION if present, or else from git."""
     f = ROOT / "CODE_VERSION"
     if f.exists():
         return f.read_text().strip()

@@ -21,12 +21,12 @@ from matplotlib.ticker import FuncFormatter, MultipleLocator
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parent
-SCREEN = ROOT / "archive/paper-v1/1_screen/results_screen"
-LESION = ROOT / "pilot/17_lesion_intervals/results_lesion_intervals/intervals.csv"
-FROZEN_K = ROOT / "archive/paper-v1/2_is_the_gain_real/results_credibility/almost_surely_gains.csv"
-TARGETS = ROOT / "pilot/15_pointing/results_pointing/gains.csv"          # B1 - B0: healthy-vs-diseased DINO ViT-S
-BCN = ROOT / "archive/paper-v1/9_reweighting/results_linear_stand_in/gains.csv"
-BENCH = ROOT / "pilot/16_adaptation/results_adaptation/protocol_a.csv"
+SCREEN = ROOT / "outputs/source_screen"
+LESION = ROOT / "outputs/lesion_intervals/intervals.csv"
+FROZEN_K = ROOT / "outputs/credibility_checks/almost_surely_gains.csv"
+TARGETS = ROOT / "outputs/synthetic_lesions/gains.csv"          # B1 - B0: healthy-vs-diseased DINO ViT-S
+BCN = ROOT / "outputs/reweighting_test/gains.csv"
+BENCH = ROOT / "outputs/benchmark/protocol_a.csv"
 
 # Colors from the slide deck: UNC navy, Carolina blue, slate for identity labels, pink for losses.
 NAVY, BLUE, SLATE, PINK = "#13294B", "#4B9CD3", "#4F758B", "#EF446F"
